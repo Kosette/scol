@@ -5,14 +5,14 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/jark006/jarkViewer/releases/download/v2.0/jarkViewer.exe",
+            "url": "https://github.com/jark006/JarkViewer/releases/download/v2.0/JarkViewer.exe",
             "hash": "95f5474930f0fa3c2e15050da2842420bfb737e054f737d9d9c081503d313c13"
         }
     },
-    "bin": "jarkViewer.exe",
+    "bin": "JarkViewer.exe",
     "shortcuts": [
         [
-            "jarkViewer.exe",
+            "JarkViewer.exe",
             "jarkViewer"
         ]
     ],
@@ -20,13 +20,8 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/jark006/jarkViewer/releases/download/v$version/jarkViewer.exe"
+                "url": "https://github.com/jark006/JarkViewer/releases/download/v$version/JarkViewer.exe"
             }
-        },
-        "hash": {
-            "url": "https://api.github.com/repos/jark006/jarkViewer/releases/latest",
-            "jp": "$.assets[].digest",
-            "find": "sha256:$sha256"
         }
     }
 }
