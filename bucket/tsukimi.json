@@ -1,12 +1,12 @@
 {
-    "version": "0.20.0",
+    "version": "0.21.0",
     "description": "A Simple and Easy to use EMBY client.",
     "homepage": "https://github.com/tsukinaha/tsukimi",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/kosette/tsukimi/releases/download/v0.20.0/tsukimi-x86_64-windows-gnu.7z",
-            "hash": "sha512:23b676a4e1a80166050ecfcafb75c91a6c5129baeed849e6492bad91437cf6f6a522e643e9343ac731b3fef78d080d3b1c5f1efb6aab13cb84a3e6cc94df3176"
+            "url": "https://github.com/Kosette/tsukimi/releases/download/v0.21.0/tsukimi-x86_64-windows-gnu.7z",
+            "hash": "4a90546ba8d8c3546655203ded3a41736862abccf55890f1c06d7e65637b35b0"
         }
     },
     "shortcuts": [
@@ -15,11 +15,13 @@
             "Tsukimi"
         ]
     ],
-    "checkver": "github",
+    "checkver": {
+        "github": "https://github.com/Kosette/tsukimi"
+    },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/tsukinaha/tsukimi/releases/download/v$version/tsukimi-x86_64-windows-gnu.7z"
+                "url": "https://github.com/Kosette/tsukimi/releases/download/v$version/tsukimi-x86_64-windows-gnu.7z"
             }
         }
     }

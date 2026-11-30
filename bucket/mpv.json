@@ -1,6 +1,6 @@
 {
-    "version": "0.41.0",
-    "description": "Video player based on MPlayer/mplayer2 (builds by shinchiro)",
+    "version": "0.42.0",
+    "description": "Video player based on MPlayer/mplayer2",
     "homepage": "https://mpv.io",
     "license": "LGPL-2.1-or-later,GPL-2.0-or-later",
     "notes": "You can use Icaros ('nonportable/icaros-np') to enable thumbnails for all media types.",
@@ -9,12 +9,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/mpv-player/mpv/releases/download/v0.41.0/mpv-v0.41.0-x86_64-pc-windows-msvc.zip",
-            "hash": "sha256:4e197f729f5071c6772f35fffd96e0f36e3e8a044bd9479b136bb09b7c6a80ff"
+            "url": "https://github.com/mpv-player/mpv/releases/download/v0.42.0/mpv-v0.42.0-x86_64-pc-windows-msvc.zip",
+            "hash": "sha256:8dd69cbab079086765fa5d873c09513b2834b85d146c1301718a757e8c0595ef"
         },
         "32bit": {
-            "url": "https://github.com/mpv-player/mpv/releases/download/v0.41.0/mpv-v0.41.0-i686-w64-mingw32.zip",
-            "hash": "sha256:7e88e5b53b322cc2fa8c161494c75b11c02a64252fc8c6f34a80e01d6ace4a73"
+            "url": "https://github.com/mpv-player/mpv/releases/download/v0.42.0/mpv-v0.42.0-i686-w64-mingw32.zip",
+            "hash": "sha256:af2e344e617f6af3ac7d9e03c55251b22e9797c354ad9ebc6d3b6c13bd39b2d9"
         }
     },
     "env_add_path": ".",
@@ -25,7 +25,9 @@
         ]
     ],
     "persist": "portable_config",
-    "checkver": "github",
+    "checkver": {
+        "github": "https://github.com/mpv-player/mpv"
+    },
     "autoupdate": {
         "architecture": {
             "64bit": {
