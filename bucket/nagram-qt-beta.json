@@ -1,16 +1,16 @@
 {
-    "version": "7.5.2.2",
+    "version": "7.5.2.3-beta",
     "description": "An independent Telegram desktop client based on Telegram Desktop (including beta releases).",
     "homepage": "https://github.com/NextAlone/Nagram-Qt",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/NextAlone/Nagram-Qt/releases/download/v7.5.2.2/Nagram-7.5.2.2-windows-x64.zip",
-            "hash": "0814fa375e9346a612426d87fb43777a060d5c9d2562363c912b38291369351b"
+            "url": "https://github.com/NextAlone/Nagram-Qt/releases/download/v7.5.2.3-beta/Nagram-7.5.2.3-beta-windows-x64.zip",
+            "hash": "8bedb602a05db607b0c1360c956e3b9dfff3b2fbd8ee48c5dabbfb9abb383aad"
         },
         "arm64": {
-            "url": "https://github.com/NextAlone/Nagram-Qt/releases/download/v7.5.2.2/Nagram-7.5.2.2-windows-arm64.zip",
-            "hash": "70f2a029ce9041bd5a8a945fc6a024ce8066780f92d50ce30a5bad22a1eefd54"
+            "url": "https://github.com/NextAlone/Nagram-Qt/releases/download/v7.5.2.3-beta/Nagram-7.5.2.3-beta-windows-arm64.zip",
+            "hash": "e7231221d9a62203c281856b4ceca163d30c0cd534a1bf736469713a0b067d71"
         }
     },
     "shortcuts": [
