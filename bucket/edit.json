@@ -15,7 +15,10 @@
             "extract_dir": "edit-2.1.0-aarch64-windows"
         }
     },
-    "bin": "edit.exe",
+    "bin": [
+        "edit.exe",
+        ["edit.exe", "ed"]
+    ],
     "pre_install": "Get-ChildItem \"$dir\" -Recurse -File | Where-Object { $_.Name -ne 'edit.exe' } | Remove-Item -Force",
     "checkver": "github",
     "autoupdate": {
